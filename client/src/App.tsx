@@ -23,6 +23,11 @@ function Router() {
       <Route path="/about" component={Home} />
       <Route path="/__auth-rls-test" component={AuthRlsTest} />
       <Route path="/admin/login" component={AdminLogin} />
+      <Route path="/admin/laptops/new">
+        <AdminRoute>
+          <AdminLaptopDetails />
+        </AdminRoute>
+      </Route>
       <Route path="/admin/laptops/:id">
         <AdminRoute>
           <AdminLaptopDetails />
